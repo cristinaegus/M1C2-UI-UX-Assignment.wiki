@@ -19,7 +19,9 @@ Link https://lucid.app/lucidchart/6c89f5e2-3fdc-47fe-be66-427732c0320c/edit?view
 
 Task 4 Identify the prime objective of Facebook,Twitter, Google, Youtube
 el" prime objetive"  en Facebook es proporcionar a los usuarios una plataforma donde puedan crear sus propias y únicas paginas con su contenido y que este se pueda compartir con otros usuarios conectados , en definitiva es un lugar para compartir información . 
-En Twitter es un plataforma donde sus usuarios comparten opiniones , 
+En Twitter es un plataforma donde sus usuarios comparten opiniones , en un principio se creo para compartir artículos de prensa de periódicos, tú publicas una opinión y los demás usuarios comentan o comparten esta información. Todas estas paginas han evolucionado y ahora son los videos ,las imágenes lo que se comenta . 
+En Google que es un motor de búsqueda de información en la red, que hacen que el usuario escribiendo unas palabras claves este motor encuentra la web o las webs que contienen esta información . Todas las paginas pagan el posicionamiento, es decir que si quieres que tu pagina aparezca la primera puedes pagar a Google para posicionarla la primera, también existen enlaces de publicidad a paginas que han pagado. 
+Youtube es una plataforma que comparte videos en streeming . Los usuarios cuelgan estos videos que comparten con el resto de usuarios .También existen creadores de contenido a los que paga Youtube y dependiendo de las visitas y el lugar donde estén los usuarios que vean estos videos reciben un dinero . La publicidad y el compartir información es el principal objetivo de estas paginas , así como el identificar de forma muy precisa los gustos de los usuarios para ofrecerles información acorde a sus gustos.
 
 
 
